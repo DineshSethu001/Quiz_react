@@ -1,0 +1,7 @@
+export {default as MainComponent} from './MainComponent.jsx'
+export {default as Header} from './Header.jsx'
+export {default as Loader} from './Loader.jsx'
+export {default as ErrorMessage} from './ErrorMessage.jsx'    
+export {default as StartScreen} from './StartScreen.jsx'
+export {default as Question} from './Question.jsx'
+export {default as NextButton} from './NextButton.jsx'
